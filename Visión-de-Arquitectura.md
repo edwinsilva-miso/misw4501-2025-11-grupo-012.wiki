@@ -30,7 +30,7 @@ La visión de arquitectura para el proyecto "Compañía Comercializadora de Prod
   * Pérdida de clientes hacia la competencia
   * Mala imagen ante los clientes
 
-* PLogística y distribución
+* Logística y distribución
 
   * Falta de planeación en las entregas
   * Rutas de entrega ineficientes
