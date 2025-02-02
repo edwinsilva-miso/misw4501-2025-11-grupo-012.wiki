@@ -13,9 +13,49 @@ La visión de arquitectura para el proyecto "Compañía Comercializadora de Prod
   * Las transacciones se hacen en efectivo, lo cual puede considerarse un riesgo de dinero
   * No existe un proceso de pago unificado
 
-## Objetivos
+* Gestión de inventarios
 
-### Objetivos de los Stakeholders
+  * Falta de información en tiempo real del inventario disponible
+  * Desconocimiento de cantidades exactas de productos
+  * Falta de control sobre estado de productos y fechas de vencimiento
+  * Oferta de productos sin inventario suficiente
+  * Desaparición de productos en bodega
+
+* Servicio al cliente 
+
+  * Incumplimiento en tiempos de entrega
+  * Entrega de productos equivocados
+  * Entrega de productos en mal estado
+  * Entrega de cantidades incorrectas
+  * Pérdida de clientes hacia la competencia
+  * Mala imagen ante los clientes
+
+* PLogística y distribución
+
+  * Falta de planeación en las entregas
+  * Rutas de entrega ineficientes
+  * Asignación incorrecta de camiones para entregas
+  * Control deficiente en la preparación de envíos
+
+* Mercadeo
+
+  * No aprovechamiento de información recolectada en campo
+  * Falta de preparación para eventos especiales de alto consumo
+  * Pérdida de oportunidades ante la competencia
+
+* Seguridad de transporte
+
+  * Altas pérdidas por mercancía robada
+  * Riesgos de seguridad para conductores que manejan efectivo
+  * Posible mal uso del dinero por parte de conductores
+
+* Tecnología y herramientas
+
+  * Fuerza de ventas sin herramientas adecuadas
+  * Falta de sistemas de información necesarios
+  * Ausencia de control en tiempo real
+
+## Objetivos
 
 * Crecer en el mercado un 3% anual por los siguientes 4 años.
 * Reducir el número de inconformidades de entregas de los pedidos de los clientes en un 10% en los siguientes 2 años.
@@ -47,8 +87,11 @@ La visión de arquitectura para el proyecto "Compañía Comercializadora de Prod
 
 ## Esfuerzo
 
-WIP
+El esfuerzo estimado para la ejecución de las actividades es de 16 semanas, de las cuales se desglosan los siguientes hitos:
+
+* Semana 1 a 8: Diseño de la arquitectura del proyecto, planificación del proyecto y diseño de pruebas y plan de implementación.
+* Semana 9 a 16: Construcción del prototipo, pruebas e implementación.
 
 ## Modelos
 
-WIP
+
