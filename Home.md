@@ -1,7 +1,7 @@
 # Bienvenidos a la Wiki MISW-4501-2025-11
 ## Grupo 12
 
-## Integrantes
+### Integrantes
 
 * Santiago Andrés Alarcón (s.alarcong@uniandes.edu.co)
 * Miguel Ángel Ávila Torres (ma.avilat12@uniandes.edu.co)
