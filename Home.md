@@ -3,10 +3,10 @@
 
 ## Integrantes
 
-* Santiago Andrés Alarcón
-* Miguel Ángel Ávila Torres
-* Johan Sebastián Tibaquirá
-* Edwin Alexander Silva López
+* Santiago Andrés Alarcón (s.alarcong@uniandes.edu.co)
+* Miguel Ángel Ávila Torres (ma.avilat12@uniandes.edu.co)
+* Johan Sebastián Tibaquirá (j.tibaquira@uniandes.edu.co)
+* Edwin Alexander Silva López (ea.silval1@uniandes.edu.co)
 
 ## Contenido
 
