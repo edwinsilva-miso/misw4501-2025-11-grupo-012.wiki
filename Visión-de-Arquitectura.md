@@ -94,4 +94,21 @@ El esfuerzo estimado para la ejecución de las actividades es de 16 semanas, de 
 
 ## Modelos
 
+### Contexto
+
+![ccp_modelos_v1-cpp-contexto](https://github.com/user-attachments/assets/76cc7fbf-3089-435b-bdb7-c5352697d08b)
+
+### Dominio
+
+![ccp_modelos_v1-cpp-dominio](https://github.com/user-attachments/assets/1ed23386-fb1a-4871-9e50-d12c51db0ae1)
+
+### Componentes
+
+![ccp_modelos_v1-ccp-componentes drawio](https://github.com/user-attachments/assets/f237efdd-ef03-487c-a1e0-5bd8eacbf60f)
+
+### Despliegue
+
+![ccp_modelos_v1-ccp-despliegue drawio](https://github.com/user-attachments/assets/2210deb7-1648-47d9-91b0-49d8f0c22f54)
+
+
 
