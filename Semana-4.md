@@ -10,7 +10,7 @@
 ## Contenido
 
 1. [Diseño Técnico](Diseno-Tecnico)
-2. [Propuesta de experimentos](Experimentos-de-Arquitectura)
+2. [Propuesta de experimentos](https://uniandes-my.sharepoint.com/:p:/g/personal/j_tibaquira_uniandes_edu_co/EYmiMucrqIhNhmCw8sPv64QBr7e3Ov6_7rWt_HtHvnT9eg?e=N99LIq)
 3. [Estrategia de pruebas](https://uniandes-my.sharepoint.com/:w:/g/personal/j_tibaquira_uniandes_edu_co/Efbf-6TSOx9PrAeuIHBtvtYBJMZYu8LX7iK8K1cEQz1spg?e=gdQhVn)
 
 ## Video de entrega
