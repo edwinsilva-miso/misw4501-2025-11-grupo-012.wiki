@@ -10,39 +10,11 @@ En esta vista se exponen todos los participantes del proyecto en curso, de cómo
 
 ### Diagrama
 
-<img width="649" alt="Screenshot 2025-02-02 at 2 00 47 PM" src="https://github.com/user-attachments/assets/859c4585-e2c6-4f56-8d57-a6fc82df06a5" />
+
 
 ### Descripción
 
-Dentro de la definición del modelo para exponer la información se identificaron las siguientes entidades:
 
-* Pedido: encargado de gestionar toda la información relacionada con el pedido en cuanto a quién lo realiza, qué productos están relacionados con el pedido, fechas de pedido y entrega. Además se relaciona con las rutas de entrega de la operación para que dicho pedido pueda ser rastreado.
-
-* DetallePedido: encargado de almacenar la información del detalle de cada pedido, relacionado directamente con Pedido y Producto.
-
-* Producto: encargado de gestionar la información del producto que la comercializadora compra y distribuye.
-
-* Inventario: encargado de gestionar la información del inventario de cada producto que se realiza en el momento de su almacenamiento.
-
-* Bodega: entidad que gestiona la información de una bodega, la cual es la encargada de almacenar el inventario de productos.
-
-* Cliente: entidad que identifica un cliente dentro del sistema.
-
-* Vendedor: entidad que identifica un vendedor de la comercializadora dentro del sistema.
-
-* Fabricante: o Proveedor, entidad que gestiona la información de un proveedor de productos dentro de la comercializadora.
-
-* RutaEntrega: entidad que abstrae la ruta de las entregas para cada pedido realizado.
-
-* Transportador: entidad que identifica a un transportador dentro del sistema.
-
-### Puntos de sensibilidad
-
-* La información se encuentra organizada desde la principal entidad que es Pedido, lo cual a partir de allí se desencadena las diferentes relaciones que tienen en el flujo de información para poder realizar actividades del negocio.
-
-### Puntos de tradeoff
-
-* La decisión de utilizar patrones como database-per-service puede incurrir en falta de integridad de la información, por lo cual se debe tener extremo cuidado con las estrategias de compensación de información en el momento de realizar transacciones.
 
 ## Vista funcional
 
@@ -50,10 +22,28 @@ Dentro de la definición del modelo para exponer la información se identificaro
 
 ![ccp_modelos_v2-ccp-componentes drawio](https://github.com/user-attachments/assets/536ae988-7bdf-4729-8c3a-60f67b92b055)
 
-### 
+### Descripción
+
+Este modelo resuelve de cómo los componentes interactúan entre sí usando varias tácticas para garantizar integridad, disponibilidad y seguridad.
+
+* Se decide configurar una capa de [Backend For Frontend](https://bff-patterns.com) para disponibiizar la aplicación de acuerdo a cada scope de ingreso (WebApp o Mobile), con esto el tráfico entrante se distribuye de manera más eficiente porque los llamados desde los clientes no se "cruzan" entre sí.
+
+* Se configura un único acceso mediante un autorizador OAuth para la identificación de los usuarios, ya que tanto transportistas, clientes, vendedores y otros usuarios del sistema necesitan ser auteticados y autorizados de acuerdo a los niveles de acceso.
+
+* Para transacciones con sistemas externos se pueden usar eventos de mensajes con información relacionada a pagos de pedidos e información de productos y pedidos para el cálculo de compras. Con esto se mejora la integridad de la información y los tiempos de respuesta, ya que son eventos asíncronos que pueden suceder en simultáneas veces.
+
 
 ## Vista de Despliegue
 
 ### Diagrama
 
 ![ccp_modelos_v2-ccp-despliegue drawio](https://github.com/user-attachments/assets/c2a36217-d425-478b-943c-27ff21eb64fb)
+
+### Descripción
+
+Para este apartado se usan las capacidades del proveedor de nube Google Cloud Platform para poder orquestar servicios mediante los Backend For Frondends, además de orquestar los microservicios que se usarán para plantear una solución escalable y disponible. También se utilizan colas de mensajes para tener comunicación asíncrona también. Estas tácticas se utilizan para favorecer la disponibilidad.
+
+Las colas de mensajes se colocan en otro servidor para aumentar la disponibilidad. También se utiliza para desacoplar los microservicios de organizadores y eventos y los microservicios de empresas y servicios. Todo esto con el fin de aumentar la disponibilidad.
+
+
+
