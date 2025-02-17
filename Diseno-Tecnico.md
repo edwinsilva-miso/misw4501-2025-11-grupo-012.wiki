@@ -6,15 +6,15 @@ En la presente página se expondrán las vistas funcional, de información y des
 
 ## Vista de Información.
 
-En esta vista se exponen todos los participantes del proyecto en curso, de cómo se relacionan y cómo intercambian información.
-
 ### Diagrama
 
-
+![ccp_modelos_v1-ccp-informacion drawio](https://github.com/user-attachments/assets/48be3414-94ff-4985-acb3-d127991f6d8a)
 
 ### Descripción
 
+Dentro del flujo de información se pueden visualizar el uso de Backends For Frontends para centralizar los llamados de acuerdo a cada aplicación usada, ya sea webo móvil.
 
+Las plataformas de mensajería se implementarion con la finalidad de desacoplar los servicios externos con los servicios de Clientes, Pedidos, Entregas, La IA de compras, pasarela de pagos e inventario. Servicios críticos del negocio en donde se espera que prevalezca la disponibilidad de dichos servicios.
 
 ## Vista funcional
 
