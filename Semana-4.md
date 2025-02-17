@@ -13,6 +13,10 @@
 2. [Propuesta de experimentos](Experimentos-de-Arquitectura)
 3. [Estrategia de pruebas](https://uniandes-my.sharepoint.com/:w:/g/personal/j_tibaquira_uniandes_edu_co/Efbf-6TSOx9PrAeuIHBtvtYBJMZYu8LX7iK8K1cEQz1spg?e=gdQhVn)
 
+## Video de entrega
+
+Se realiza (video de entrega)[] con las evidencias del aprendizaje.
+
 ## Enlaces de interés
 
 * [Board de actividades del proyecto](https://github.com/users/edwinsilva-miso/projects/2)
