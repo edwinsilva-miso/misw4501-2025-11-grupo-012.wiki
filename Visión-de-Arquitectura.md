@@ -96,7 +96,7 @@ El esfuerzo estimado para la ejecución de las actividades es de 16 semanas, de 
 
 ### Contexto
 
-<img width="1429" alt="Screenshot 2025-02-02 at 2 01 21 PM" src="https://github.com/user-attachments/assets/08dabe7a-abce-411a-894c-6250cf645541" />
+<img width="2546" alt="Screenshot 2025-02-16 at 8 24 19 PM" src="https://github.com/user-attachments/assets/3265a8a2-8e30-4e51-b0e0-13e04c6d76c8" />
 
 ### Dominio
 
@@ -104,11 +104,11 @@ El esfuerzo estimado para la ejecución de las actividades es de 16 semanas, de 
 
 ### Componentes
 
-![ccp_modelos_v1-ccp-componentes drawio](https://github.com/user-attachments/assets/f237efdd-ef03-487c-a1e0-5bd8eacbf60f)
+![ccp_modelos_v2-ccp-componentes drawio](https://github.com/user-attachments/assets/536ae988-7bdf-4729-8c3a-60f67b92b055)
 
 ### Despliegue
 
-![ccp_modelos_v1-ccp-despliegue drawio](https://github.com/user-attachments/assets/2210deb7-1648-47d9-91b0-49d8f0c22f54)
+![ccp_modelos_v2-ccp-despliegue drawio](https://github.com/user-attachments/assets/c2a36217-d425-478b-943c-27ff21eb64fb)
 
 
 
