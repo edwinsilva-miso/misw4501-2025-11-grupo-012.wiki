@@ -30,7 +30,7 @@ Este modelo resuelve de cómo los componentes interactúan entre sí usando vari
 
 * Se configura un único acceso mediante un autorizador OAuth para la identificación de los usuarios, ya que tanto transportistas, clientes, vendedores y otros usuarios del sistema necesitan ser auteticados y autorizados de acuerdo a los niveles de acceso.
 
-* Para transacciones con sistemas externos se pueden usar eventos de mensajes con información relacionada a pagos de pedidos e información de productos y pedidos para el cálculo de compras. Con esto se mejora la integridad de la información y los tiempos de respuesta, ya que son eventos asíncronos que pueden suceder en simultáneas veces.
+* Para transacciones con sistemas externos se pueden usar eventos de mensajes con información relacionada a pagos de pedidos e información de productos y pedidos para el cálculo de compras. Con esto se mejora la disponibilidad y facilidad de modificación, ya que son componentes aislados que no ofrecen dificultad para poder ser modificados, además de que se pueden escalar horizontalmente debido a su naturaleza de microservicios.
 
 
 ## Vista de Despliegue
