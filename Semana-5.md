@@ -9,7 +9,7 @@
 ## Contenido
 
 1. [Diseño Técnico](Diseno-Tecnico)
-2. [Diseño de experimentos](https://uniandes-my.sharepoint.com/:p:/g/personal/j_tibaquira_uniandes_edu_co/EYmiMucrqIhNhmCw8sPv64QBg_Pq231c77k1mUTP0Pz0pw?e=9n2nKS)
+2. [Diseño de experimentos](https://uniandes-my.sharepoint.com/:p:/g/personal/ea_silval1_uniandes_edu_co/EUDjRxuoR9xCqZoKo6wu4QcBgn0xB1B02v2FTj6494QCsQ?e=Fr85oC)
 2. [Estrategia de pruebas](https://uniandes-my.sharepoint.com/:w:/g/personal/j_tibaquira_uniandes_edu_co/EfmUZb0XauFIkWdEa5wH1fwBJCwR5LxpxEpmBCtQzGZy6A?e=BWuSyv)
 
 ## Video de entrega
