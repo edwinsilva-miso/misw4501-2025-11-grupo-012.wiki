@@ -20,7 +20,8 @@ Las plataformas de mensajería se implementarion con la finalidad de desacoplar 
 
 ### Diagrama
 
-![ccp_modelos_v2-ccp-componentes drawio](https://github.com/user-attachments/assets/536ae988-7bdf-4729-8c3a-60f67b92b055)
+![ccp_modelos_v3-ccp-componentes drawio](https://github.com/user-attachments/assets/8dcd66d4-fd77-4aa8-9f9d-01a70af84e37)
+
 
 ### Descripción
 
@@ -37,7 +38,8 @@ Este modelo resuelve de cómo los componentes interactúan entre sí usando vari
 
 ### Diagrama
 
-![ccp_modelos_v2-ccp-despliegue drawio](https://github.com/user-attachments/assets/c2a36217-d425-478b-943c-27ff21eb64fb)
+![ccp_modelos_v3-ccp-despliegue drawio](https://github.com/user-attachments/assets/0c9740c6-c8fc-4867-b288-a3bcd16af52a)
+
 
 ### Descripción
 
