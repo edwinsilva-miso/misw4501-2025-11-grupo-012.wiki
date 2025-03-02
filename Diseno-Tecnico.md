@@ -9,6 +9,7 @@ En la presente página se expondrán las vistas funcional, de información y des
 ### Diagrama
 
 ![ccp_modelos_v1-ccp-informacion drawio](https://github.com/user-attachments/assets/48be3414-94ff-4985-acb3-d127991f6d8a)
+![image](https://github.com/user-attachments/assets/fe63307c-f051-4828-a4a1-867b59627890)
 
 ### Descripción
 
