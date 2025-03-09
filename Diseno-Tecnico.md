@@ -33,7 +33,7 @@ Este modelo resuelve de cómo los componentes interactúan entre sí usando vari
 
 * Para transacciones con sistemas externos se pueden usar eventos de mensajes con información relacionada a pagos de pedidos e información de productos y pedidos para el cálculo de compras. Con esto se mejora la disponibilidad y facilidad de modificación, ya que son componentes aislados que no ofrecen dificultad para poder ser modificados, además de que se pueden escalar horizontalmente debido a su naturaleza de microservicios.
 
-**NOTA**: Se realiza ajuste del modelo de componentes basados en los resultados de la experimentación. Para ver más revise [aquí](http://fakepage.org)
+**NOTA**: Se realiza ajuste del modelo de componentes basados en los resultados de la experimentación. Para ver más revise [aquí](https://uniandes-my.sharepoint.com/:w:/g/personal/ea_silval1_uniandes_edu_co/EZsMGHq-s85OnIxIcLicW3wBh6fJN-rLhk8gwg-Jb9l4tw?e=r78Hv9)
 
 
 ## Vista de Despliegue
@@ -50,7 +50,7 @@ Para este apartado se usan las capacidades del proveedor de nube Google Cloud Pl
 
 Las colas de mensajes se colocan en otro servidor para aumentar la disponibilidad. También se utiliza para desacoplar los microservicios de organizadores y eventos y los microservicios de empresas y servicios. Todo esto con el fin de aumentar la disponibilidad.
 
-**NOTA**: Se realiza ajuste del modelo de despliegue basados en los resultados de la experimentación. Para ver más revise [aquí](http://fakepage.org)
+**NOTA**: Se realiza ajuste del modelo de despliegue basados en los resultados de la experimentación. Para ver más revise [aquí](https://uniandes-my.sharepoint.com/:w:/g/personal/ea_silval1_uniandes_edu_co/EZsMGHq-s85OnIxIcLicW3wBh6fJN-rLhk8gwg-Jb9l4tw?e=r78Hv9)
 
 
 
