@@ -8,7 +8,6 @@ En la presente página se expondrán las vistas funcional, de información y des
 
 ### Diagrama
 
-![ccp_modelos_v1-ccp-informacion drawio](https://github.com/user-attachments/assets/48be3414-94ff-4985-acb3-d127991f6d8a)
 ![image](https://github.com/user-attachments/assets/fe63307c-f051-4828-a4a1-867b59627890)
 
 ### Descripción
@@ -21,7 +20,7 @@ Las plataformas de mensajería se implementarion con la finalidad de desacoplar 
 
 ### Diagrama
 
-![ccp_modelos_v3-ccp-componentes drawio](https://github.com/user-attachments/assets/8dcd66d4-fd77-4aa8-9f9d-01a70af84e37)
+![ccp_modelos_v4-ccp-componentes drawio](https://github.com/user-attachments/assets/950d2d89-95c0-4af4-990d-a3d43eb6fdbb)
 
 
 ### Descripción
@@ -34,12 +33,15 @@ Este modelo resuelve de cómo los componentes interactúan entre sí usando vari
 
 * Para transacciones con sistemas externos se pueden usar eventos de mensajes con información relacionada a pagos de pedidos e información de productos y pedidos para el cálculo de compras. Con esto se mejora la disponibilidad y facilidad de modificación, ya que son componentes aislados que no ofrecen dificultad para poder ser modificados, además de que se pueden escalar horizontalmente debido a su naturaleza de microservicios.
 
+**NOTA**: Se realiza ajuste del modelo de componentes basados en los resultados de la experimentación. Para ver más revise [aquí](http://fakepage.org)
+
 
 ## Vista de Despliegue
 
 ### Diagrama
 
-![ccp_modelos_v3-ccp-despliegue drawio](https://github.com/user-attachments/assets/0c9740c6-c8fc-4867-b288-a3bcd16af52a)
+
+![ccp_modelos_v4-ccp-despliegue drawio](https://github.com/user-attachments/assets/767a42c2-c2e1-4240-8e2a-0d1d4f5a3345)
 
 
 ### Descripción
@@ -47,6 +49,8 @@ Este modelo resuelve de cómo los componentes interactúan entre sí usando vari
 Para este apartado se usan las capacidades del proveedor de nube Google Cloud Platform para poder orquestar servicios mediante los Backend For Frondends, además de orquestar los microservicios que se usarán para plantear una solución escalable y disponible. También se utilizan colas de mensajes para tener comunicación asíncrona también. Estas tácticas se utilizan para favorecer la disponibilidad.
 
 Las colas de mensajes se colocan en otro servidor para aumentar la disponibilidad. También se utiliza para desacoplar los microservicios de organizadores y eventos y los microservicios de empresas y servicios. Todo esto con el fin de aumentar la disponibilidad.
+
+**NOTA**: Se realiza ajuste del modelo de despliegue basados en los resultados de la experimentación. Para ver más revise [aquí](http://fakepage.org)
 
 
 
