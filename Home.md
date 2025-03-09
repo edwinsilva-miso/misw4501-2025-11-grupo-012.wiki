@@ -15,8 +15,8 @@
 3. [Semana 3](Semana-3)
 4. [Semana 4](Semana-4)
 5. [Semana 5](Semana-5)
-6. [Semana 5](Semana-6)
-7. [Semana 5](Semana-7)
+6. [Semana 6](Semana-6)
+7. [Semana 7](Semana-7)
 
 ## Enlaces de interés
 
